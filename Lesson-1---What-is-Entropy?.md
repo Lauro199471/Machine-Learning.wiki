@@ -45,3 +45,12 @@ Well, as a first attempt, let’s remember the definition of entropy:(back to th
 ![0_kvgucliyuvud7q6n_](https://user-images.githubusercontent.com/13907836/46785540-e2896680-cce6-11e8-83a3-cb6eefa61028.png)
 
 This number of arrangements won’t be part of the formula for entropy, but it gives us an idea, that if there are many arrangements, then entropy is large, and if there are very few arrangements, then entropy is low. The idea is, to consider the probability of drawing the balls in a certain way, from each bucket.
+
+# Entropy Formula
+So, in order to come up with a formula, we’ll consider the following game for the buckets of balls.
+
+The rules go as follows:
+1. We choose one of the three buckets.
+2. We are shown the balls in the bucket, in some order. Then, the balls go back in the bucket.
+3. We then pick one ball out of the bucket, one at a time, record the color, and return the ball back to the bucket.
+4. If the colors recorded make the same sequence than the sequence of balls that we were shown at the beginning, then you win. If not, then you lose.
