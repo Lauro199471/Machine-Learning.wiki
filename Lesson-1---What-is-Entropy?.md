@@ -43,3 +43,5 @@ So now the question is, how do we come up a formula which gives us a low entropy
 Well, as a first attempt, let’s remember the definition of entropy:(back to the water molecule example) If molecules have many possible rearrangements, then the system has high entropy, and if they have very few rearrangements, then the system has low entropy. So a first attempt would be to count the number of rearrangements of these balls. In this case, we have 1 possible rearrangement for Bucket 1, 4 for Bucket 2, and 6 for Bucket 3.
 ![1_c06nx9nwnjxyafxmppnmnq](https://user-images.githubusercontent.com/13907836/46785517-d1405a00-cce6-11e8-9fb7-7eef1fb2e45d.png)
 ![0_kvgucliyuvud7q6n_](https://user-images.githubusercontent.com/13907836/46785540-e2896680-cce6-11e8-83a3-cb6eefa61028.png)
+
+This number of arrangements won’t be part of the formula for entropy, but it gives us an idea, that if there are many arrangements, then entropy is large, and if there are very few arrangements, then entropy is low. The idea is, to consider the probability of drawing the balls in a certain way, from each bucket.
